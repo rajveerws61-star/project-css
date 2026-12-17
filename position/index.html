@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+            list-style: none;
+        }
+
+        header {
+            width: 1400px;
+            border: 1px solid black;
+            margin: auto;
+            background: rgb(42, 42, 217);
+            position: sticky;
+            top: 0px;
+            z-index: 99;
+        }
+
+        .row {
+            display: flex;
+            align-items: center;
+        }
+
+        .row div:first-child {
+            width: 25%;
+        }
+
+        .row div:last-child {
+            width: 75%;
+        }
+
+        .logo img {
+            width: 150px;
+            padding: 20px;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li {
+            color: white;
+            padding: 25px 0px;
+            font-size: 18px;
+        }
+
+        nav ul li:hover {
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .main1,
+        .main2,
+        .main3 {
+            width: 100%;
+            height: 100vh;
+            border: 1px solid red;
+        }
+
+        .chat-icon {
+            width: 50px;
+            height: 50px;
+            border: 0.5px solid green;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: green;
+            color: white;
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1;
+        }
+
+        .container {
+            width: 1100px;
+            border: 1px solid black;
+            margin: 25px auto;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: space-between;
+            padding: 20px;
+        }
+
+        .container div {
+            width: 300px;
+            height: 200px;
+            border: 1px solid red;
+            position: relative;
+        }
+
+        .container div img {
+            width: 100%;
+            height: 100%;
+        }
+
+        .addbtn {
+            position: absolute;
+            left: 10px;
+            bottom: 20px;
+            padding: 5px 25px;
+            background: lightpink;
+            border-radius: 20px;
+        }
+
+        .container div:hover{
+            cursor: pointer;
+            transform: scale(1.02);
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <header>
+        <div class="row">
+
+            <div class="logo">
+                <img src="https://deen3evddmddt.cloudfront.net/static/images/ws-cube-white-logo.svg" alt="logo" />
+            </div>
+
+            <div>
+                <nav>
+                    <ul>
+                        <li>Home</li>
+                        <li>About</li>
+                        <li>Services</li>
+                        <li>Gallery</li>
+                        <li>Contact us</li>
+                    </ul>
+                </nav>
+            </div>
+
+        </div>
+    </header>
+
+    <section class="main1">
+
+        <div class="container">
+            <div>
+                <img src="https://images.meesho.com/images/products/18229834/6534a_512.avif?width=360" alt="">
+                <button class="addbtn">Add to Cart</button>
+            </div>
+            <div>
+                <img src="https://images.meesho.com/images/products/2653067/1_512.avif?width=360" alt="">
+                <button class="addbtn">Add to Cart</button>
+            </div>
+            <div>
+                <img src="https://images.meesho.com/images/products/44175508/bbvuf_512.avif?width=360" alt="">
+                <button class="addbtn">Add to Cart</button>
+            </div>
+
+            <div>
+                <img src="https://images.meesho.com/images/products/18229834/6534a_512.avif?width=360" alt="">
+                <button class="addbtn">Add to Cart</button>
+            </div>
+            <div>
+                <img src="https://images.meesho.com/images/products/2653067/1_512.avif?width=360" alt="">
+                <button class="addbtn">Add to Cart</button>
+            </div>
+            <div>
+                <img src="https://images.meesho.com/images/products/44175508/bbvuf_512.avif?width=360" alt="">
+                <button class="addbtn">Add to Cart</button>
+            </div>
+
+        </div>
+
+    </section>
+    <section class="main2">2</section>
+    <section class="main3">3</section>
+
+    <div class="chat-icon">
+        w
+    </div>
+
+</body>
+
+</html>
